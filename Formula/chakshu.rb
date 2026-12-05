@@ -28,9 +28,19 @@ class Chakshu < Formula
     end
   end
 
+  resource "license" do
+    url "https://github.com/qdevmahesh/chakshu/releases/download/v#{version}/LICENSE"
+  end
+
+  resource "notices" do
+    url "https://github.com/qdevmahesh/chakshu/releases/download/v#{version}/THIRD_PARTY_NOTICES.md"
+  end
+
   def install
     binary = Dir["chakshu-*"].first
     bin.install binary => "chakshu"
+    resource("license").stage { prefix.install "LICENSE" }
+    resource("notices").stage { prefix.install "THIRD_PARTY_NOTICES.md" }
   end
 
   service do
