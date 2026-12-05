@@ -33,6 +33,26 @@ class Chakshu < Formula
     bin.install binary => "chakshu"
   end
 
+  service do
+    run [opt_bin/"chakshu", "start"]
+    keep_alive true
+    working_dir HOMEBREW_PREFIX
+    log_path var/"log/chakshu.log"
+    error_log_path var/"log/chakshu.log"
+  end
+
+  def caveats
+    <<~EOS
+      Start Chakshu in the background (watcher + dashboard at http://127.0.0.1:7777):
+        brew services start chakshu
+
+      Stop or check status & logs:
+        brew services stop chakshu
+        brew services info chakshu
+        tail -f #{var}/log/chakshu.log
+    EOS
+  end
+
   test do
     assert_match "chakshu", shell_output("#{bin}/chakshu --help")
   end
