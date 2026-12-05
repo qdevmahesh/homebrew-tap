@@ -7,24 +7,24 @@ class Chakshu < Formula
   on_macos do
     on_arm do
       url "https://github.com/qdevmahesh/chakshu/releases/download/v#{version}/chakshu-darwin-arm64"
-      sha256 "REPLACE_WITH_DARWIN_ARM64_SHA256"
+      sha256 "f05b4d4906ff5dff2f048b275230a4b11f8cfdcf66fc3ecf8319ddd795b7e51d"
     end
 
     on_intel do
       url "https://github.com/qdevmahesh/chakshu/releases/download/v#{version}/chakshu-darwin-amd64"
-      sha256 "REPLACE_WITH_DARWIN_AMD64_SHA256"
+      sha256 "6f7ee3cb4df019a62fe14f989a3b2955624b23dd40fe6376fc969d7581f8879f"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/qdevmahesh/chakshu/releases/download/v#{version}/chakshu-linux-arm64"
-      sha256 "REPLACE_WITH_LINUX_ARM64_SHA256"
+      sha256 "600f1b53a7f1797ecce0c1f5bf1b9ce8ee352d1d09d7569e9de0cac0bce550eb"
     end
 
     on_intel do
       url "https://github.com/qdevmahesh/chakshu/releases/download/v#{version}/chakshu-linux-amd64"
-      sha256 "REPLACE_WITH_LINUX_AMD64_SHA256"
+      sha256 "5d9f6c082c4b92d221125a9677228a26c7a86f43841a2985f10b9bbc28cce851"
     end
   end
 
