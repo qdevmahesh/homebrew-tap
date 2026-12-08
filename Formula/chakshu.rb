@@ -28,12 +28,16 @@ class Chakshu < Formula
     end
   end
 
+  formula_version = version
+
   resource "license" do
-    url "https://github.com/qdevmahesh/chakshu/releases/download/v#{version}/LICENSE"
+    url "https://raw.githubusercontent.com/qdevmahesh/chakshu/v#{formula_version}/LICENSE"
+    sha256 "4ef851b15a7935c20d5799aa1a50fc460f27944bafe593178ad5bccaad59c491"
   end
 
   resource "notices" do
-    url "https://github.com/qdevmahesh/chakshu/releases/download/v#{version}/THIRD_PARTY_NOTICES.md"
+    url "https://raw.githubusercontent.com/qdevmahesh/chakshu/v#{formula_version}/THIRD_PARTY_NOTICES.md"
+    sha256 "ef8ccedf6e838ae2c88e96e118f1cc004b23609e274de727ed6a51326ab6bfba"
   end
 
   def install
